@@ -67,7 +67,7 @@ MPL-2.0 (`lightningcss`) is used only to build CSS and is not shipped in the app
 
 | Check | Result |
 |---|---|
-| `composer.json` licence field | `MIT` for all modules checked |
+| `composer.json` licence field | `MIT` in all 469 module `composer.json` files |
 | Licence file present in the package folder | **50 of 469 module folders have one; 419 do not.** `themes/accounting-erp` also has none. |
 
 The packages declare MIT and the root `LICENSE.md` covers the repository, but a
